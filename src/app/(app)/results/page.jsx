@@ -203,7 +203,7 @@ function ResultsContent() {
               <h3 style={{ fontSize: '1.3rem', color: 'var(--bark)', marginBottom: 4 }}>{t('visuallySimilar')}</h3>
               <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>{t('basedOnPhoto')}</p>
             </div>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(200px, 1fr))', gap: 12 }}>
+            <div className="card-grid">
               {result.photoMatches.map((pm) => (
                 <Link key={pm.dogId} href={`/dogs/${pm.dogId}`} style={{ textDecoration: 'none', color: 'inherit' }}>
                   <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
