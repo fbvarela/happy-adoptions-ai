@@ -262,7 +262,7 @@ export default function AssessPage() {
 
             <div className="card" style={{ marginBottom: 20 }}>
               <div className="card-title">{t('temperament')}</div>
-              <div className="grid2-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, marginTop: 8 }}>
+              <div className="grid2-mobile" style={{ gap: 10, marginTop: 8 }}>
                 {TEMPERAMENT_KEYS.map(key => (
                   <label key={key} className="checkbox-card">
                     <input type="checkbox" checked={!!form.temperament[key]} onChange={() => toggleTemp(key)} />

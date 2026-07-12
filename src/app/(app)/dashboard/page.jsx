@@ -26,7 +26,7 @@ function ProfileSection({ title, data, labels }) {
   return (
     <div className="card">
       <div className="card-title">{title}</div>
-      <div className="grid2-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px 16px', marginTop: 8 }}>
+      <div className="grid2-mobile" style={{ gap: '8px 16px', marginTop: 8 }}>
         {entries.map(([key, label]) => (
           <div key={key}>
             <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.03em' }}>{label}</span>

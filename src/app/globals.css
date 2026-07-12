@@ -313,7 +313,9 @@ textarea.input { resize: vertical; min-height: 80px; }
 
 /* ── Layout utilities ─── */
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.grid2-mobile { display: grid; grid-template-columns: 1fr 1fr; }
 .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
 .flex { display: flex; align-items: center; }
 .gap8 { gap: 8px; }
 .gap12 { gap: 12px; }

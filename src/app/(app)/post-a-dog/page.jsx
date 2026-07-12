@@ -183,7 +183,7 @@ export default function PostADogPage() {
               {t('photosDescription')}
             </p>
             {form.photos.length > 0 && (
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 8, marginBottom: 12 }}>
+              <div className="grid3" style={{ gap: 8, marginBottom: 12 }}>
                 {form.photos.map((src, i) => (
                   <div key={i} style={{ position: 'relative', paddingTop: '75%', borderRadius: 'var(--radius-sm)', overflow: 'hidden', background: 'var(--line)' }}>
                     <img src={src} alt="" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
@@ -213,7 +213,7 @@ export default function PostADogPage() {
 
           <div className="card" style={{ marginBottom: 20 }}>
             <div className="card-title">{t('temperament')}</div>
-            <div className="grid2-mobile" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+            <div className="grid2-mobile" style={{ gap: 10 }}>
               {TEMPERAMENT_ENTRIES.map(({ key, icon }) => (
                 <label key={key} className="checkbox-card">
                   <input type="checkbox" checked={!!form.temperament[key]} onChange={() => toggleTemp(key)} />
